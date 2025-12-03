@@ -1,0 +1,24 @@
+table{
+    width: 400px;
+    text-align: left;
+}
+
+table, th, tr, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 0.5rem 1rem;
+}
+tr:nth-child(odd){
+    background-color: rgba(243, 133, 7, 0.881);
+}
+ol{text-align: left;}
+
+form{
+    background-color: rgba(243, 133, 7, 0.881);
+}
+h1{
+    background-color:  rgba(243, 133, 7, 0.881);
+}
+textarea{
+    background-color: beige;
+}
